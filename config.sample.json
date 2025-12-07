@@ -1,0 +1,5 @@
+{
+  "profiles": {
+    "AWS CodeBuild us-west-2 (test-pr)": "research"
+  }
+}
